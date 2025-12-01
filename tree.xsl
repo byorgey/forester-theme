@@ -245,6 +245,8 @@
           <xsl:apply-templates select="f:meta[@name='external']" />
           <xsl:apply-templates select="f:meta[@name='slides']" />
           <xsl:apply-templates select="f:meta[@name='video']" />
+          <xsl:apply-templates select="f:meta[@name='pdf']" />
+          <xsl:apply-templates select="f:meta[@name='repo']" />
         </ul>
       </div>
     </header>

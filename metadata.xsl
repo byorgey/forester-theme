@@ -162,4 +162,20 @@
     </li>
   </xsl:template>
 
+  <xsl:template match="f:meta[@name='pdf']">
+    <li class="meta-item">
+      <a class="link external" href="{.}">
+        <xsl:text>PDF</xsl:text>
+      </a>
+    </li>
+  </xsl:template>
+
+  <xsl:template match="f:meta[@name='repo']">
+    <li class="meta-item">
+      <a class="link external" href="{.}">
+        <xsl:text>GitHub</xsl:text>
+      </a>
+    </li>
+  </xsl:template>
+
 </xsl:stylesheet>
