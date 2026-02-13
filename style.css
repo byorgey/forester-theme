@@ -623,3 +623,12 @@ ol li ol li ol {
  background-color: #bbb;
  color: white;
 }
+
+.block[data-taxon="Subproof"] {
+    border-left: 3px solid black;
+    margin-top: 6px;
+}
+
+.block[data-taxon="Subproof"] > details > summary {
+    display: none;
+}
