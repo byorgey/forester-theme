@@ -627,8 +627,17 @@ ol li ol li ol {
 .block[data-taxon="Subproof"] {
     border-left: 3px solid black;
     margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.block[data-taxon="Subproof"] > details[open] {
+    margin-bottom: 0px;
 }
 
 .block[data-taxon="Subproof"] > details > summary {
     display: none;
+}
+
+.forester-block {
+    text-align: center;
 }
